@@ -380,6 +380,51 @@
 
     {
       authors:
+        'Ruojin Wang, Chong Feng, Ge Shi, Fang Liu, Yue Feng',
+
+      title_en:
+        'Subjective Annotation Quality Evaluation with Interpretable Risk Signals',
+
+      title_zh:
+        '基于可解释风险信号的主观标注质量评估',
+
+      venue:
+        'AAAI 2027 (CCF A)',
+    },
+
+    {
+      authors:
+        'Xiang Lin, Chong Feng, Jiu Sha, Ge Shi, Hang Lin, Chunji Lv, Jiawei Chen, Shuanghong Huang, Yanghao Zhou',
+
+      title_en:
+        'SpaceSlot: Source-Aware Perception and Language Reasoning for Dynamic Binaural Scenes',
+
+      title_zh:
+        'SpaceSlot：面向动态双耳音频场景的声源感知与语言推理',
+
+      venue:
+        'AAAI 2027 (CCF A)',
+    },
+
+    {
+      authors:
+        'Kaiyuan Zhang, Chong Feng*, Ge Shi, Lingnan Xu, Bo Wang',
+
+      title_en:
+        'TSA-RAG: Structure-Preserving Retrieval-Augmented Generation via Tiered Document Graph',
+
+      title_zh:
+        'TSA-RAG：基于分层文档图的结构保持型检索增强生成',
+
+      venue:
+        'Findings of EMNLP 2026',
+
+      url:
+        'https://aclanthology.org/2026.findings-emnlp.754/',
+    },
+
+    {
+      authors:
         'Changsen Yuan, Yueying Liu, Ge Shi*, Yanghao Zhou, Chong Feng',
 
       title_en:
@@ -988,6 +1033,38 @@
    */
 
   const TIMELINE = [
+
+    {
+      date: 'Nov 2026',
+
+      title_en:
+        'Two Papers Accepted at AAAI 2027',
+
+      title_zh:
+        '两篇论文被 AAAI 2027 录用',
+
+      desc_en:
+        'Ruojin Wang and coauthors use interpretable risk signals to evaluate subjective annotation quality. Xiang Lin and coauthors introduce SpaceSlot for sound source perception and language reasoning in dynamic binaural scenes.',
+
+      desc_zh:
+        '两项研究分别探索如何利用可解释的风险信号评估主观标注质量，以及如何通过 SpaceSlot 在动态双耳音频场景中感知声源并进行语言推理。',
+    },
+
+    {
+      date: 'Aug 2026',
+
+      title_en:
+        'TSA-RAG Accepted to Findings of EMNLP 2026',
+
+      title_zh:
+        'TSA-RAG 被 EMNLP 2026 Findings 录用',
+
+      desc_en:
+        'TSA-RAG uses a tiered document graph to retrieve evidence across documents while preserving the structure of each document.',
+
+      desc_zh:
+        'TSA-RAG 将文档间的关联和文档内部的层次结构整合到同一张图中，使模型在跨文档检索证据时保留原文的上下文。',
+    },
 
     {
       date: 'Jul 2026',
