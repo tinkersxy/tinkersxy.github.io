@@ -1032,6 +1032,9 @@
    * =========================================================
    */
 
+  const NEWS_LIMIT = 8;
+
+  // Add new entries at the top so the homepage shows the latest news.
   const TIMELINE = [
 
     {
@@ -2061,7 +2064,7 @@
 
     clear(container);
 
-    TIMELINE.forEach(event => {
+    TIMELINE.slice(0, NEWS_LIMIT).forEach(event => {
 
       const item =
         document.createElement('div');
