@@ -380,6 +380,20 @@
 
     {
       authors:
+        'Wenbo Yan, Chong Feng, Ge Shi*, Xusong Fu',
+
+      title_en:
+        'BASED: Branch-Aware Soft Embedding Distillation for Reasoning LLMs',
+
+      title_zh:
+        'BASED：面向推理大语言模型的分支感知软嵌入蒸馏',
+
+      venue:
+        'ICLR 2027',
+    },
+
+    {
+      authors:
         'Ruojin Wang, Chong Feng, Ge Shi, Fang Liu, Yue Feng',
 
       title_en:
@@ -1036,6 +1050,22 @@
 
   // Add new entries at the top so the homepage shows the latest news.
   const TIMELINE = [
+
+    {
+      date: 'Dec 2026',
+
+      title_en:
+        'BASED Accepted at ICLR 2027',
+
+      title_zh:
+        'BASED 被 ICLR 2027 录用',
+
+      desc_en:
+        'Wenbo Yan and coauthors introduce BASED, a branch-aware soft embedding distillation method for reasoning LLMs.',
+
+      desc_zh:
+        'Wenbo Yan 等人提出了 BASED，一种面向推理大语言模型的分支感知软嵌入蒸馏方法。',
+    },
 
     {
       date: 'Nov 2026',
